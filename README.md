@@ -11,7 +11,7 @@ Jika kalian men-download atau clone repository ini, kalian WAJIB melakukan insta
 Ikuti langkah-langkah berikut di Terminal / Command Prompt:
 
 1. Clone atau Download
-Download file ZIP dari repo ini atau gunakan git clone:
+ Download file ZIP dari repo ini atau gunakan git clone:
 
-git clone [https://github.com/oci-cmd/ionic-save-data-local.git](https://github.com/oci-cmd/ionic-save-data-local.git)
+ git clone [https://github.com/oci-cmd/ionic-save-data-local.git](https://github.com/oci-cmd/ionic-save-data-local.git)
 
