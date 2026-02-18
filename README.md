@@ -1,2 +1,17 @@
-# Penyimpanan-Data-Lokal-Keamanan-Siber
-Menambahkan fitur CRUD lengkap data mahasiswa
+# Praktikum Ionic: Data Mahasiswa (Local Storage & Validation)
+Repository ini berisi source code hasil praktikum Pertemuan 7 mata kuliah Pemrograman Bergerak. Aplikasi ini mendemonstrasikan cara membuat aplikasi CRUD sederhana dengan fitur:
+
+Reactive Forms: Validasi input (Wajib diisi, Minimal karakter, Format angka).
+Capacitor Preferences: Menyimpan data secara permanen di memori HP (Local Storage).
+Real-time Update: Menggunakan ChangeDetectorRef / NgZone agar data langsung tampil tanpa refresh.
+
+#Cara Install & Menjalankan (Panduan Mahasiswa)
+Jika kalian men-download atau clone repository ini, kalian WAJIB melakukan instalasi ulang library (node_modules) agar aplikasi bisa jalan.
+
+Ikuti langkah-langkah berikut di Terminal / Command Prompt:
+
+1. Clone atau Download
+Download file ZIP dari repo ini atau gunakan git clone:
+
+git clone [https://github.com/oci-cmd/ionic-save-data-local.git](https://github.com/oci-cmd/ionic-save-data-local.git)
+
